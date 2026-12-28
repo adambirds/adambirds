@@ -1,0 +1,248 @@
+{
+  "python": {
+    "label": "python",
+    "color": "#14354c",
+    "icon": "python",
+    "icon_color": "#ffffff"
+  },
+  "powershell": {
+    "label": "powershell",
+    "color": "#0074d0",
+    "icon": "powershell",
+    "icon_color": "#ffffff"
+  },
+  "bash-script": {
+    "label": "Bash Script",
+    "color": "#121011",
+    "icon": "gnubash",
+    "icon_color": "#ffffff"
+  },
+  "typescript": {
+    "label": "typescript",
+    "color": "#007acc",
+    "icon": "typescript",
+    "icon_color": "#ffffff"
+  },
+  "javascript": {
+    "label": "javascript",
+    "color": "#323330",
+    "icon": "javascript",
+    "icon_color": "#f7df1e"
+  },
+  "postgres": {
+    "label": "PostgreSQL",
+    "color": "#316192",
+    "icon": "postgresql",
+    "icon_color": "#ffffff"
+  },
+  "redis": {
+    "label": "redis",
+    "color": "#dd0031",
+    "icon": "redis",
+    "icon_color": "#ffffff"
+  },
+  "django": {
+    "label": "Django",
+    "color": "#092e20",
+    "icon": "django",
+    "icon_color": "#44b78b"
+  },
+  "graphql": {
+    "label": "GraphQL",
+    "color": "#e10098",
+    "icon": "graphql",
+    "icon_color": "#ffffff"
+  },
+  "tailwind-css": {
+    "label": "Tailwind CSS",
+    "color": "#38b2ac",
+    "icon": "tailwindcss",
+    "icon_color": "#ffffff"
+  },
+  "next-js": {
+    "label": "Next.js",
+    "color": "#000000",
+    "icon": "nextdotjs",
+    "icon_color": "#ffffff"
+  },
+  "react": {
+    "label": "React",
+    "color": "#20232a",
+    "icon": "react",
+    "icon_color": "#61dafb"
+  },
+  "vite": {
+    "label": "Vite",
+    "color": "#646cff",
+    "icon": "vite",
+    "icon_color": "#ffffff"
+  },
+  "flutter": {
+    "label": "Flutter",
+    "color": "#02569b",
+    "icon": "flutter",
+    "icon_color": "#ffffff"
+  },
+  "ubuntu": {
+    "label": "Ubuntu",
+    "color": "#e95420",
+    "icon": "ubuntu",
+    "icon_color": "#ffffff"
+  },
+  "mac-os": {
+    "label": "macOS",
+    "color": "#000000",
+    "icon": "apple",
+    "icon_color": "#ffffff"
+  },
+  "vs-code": {
+    "label": "VS Code",
+    "color": "#0078d4",
+    "icon": "visualstudiocode",
+    "icon_color": "#ffffff"
+  },
+  "docker": {
+    "label": "docker",
+    "color": "#0db7ed",
+    "icon": "docker",
+    "icon_color": "#ffffff"
+  },
+  "github-actions": {
+    "label": "github actions",
+    "color": "#2671e5",
+    "icon": "githubactions",
+    "icon_color": "#ffffff"
+  },
+  "fiverr": {
+    "label": "fiverr",
+    "color": "#1dbf73",
+    "icon": "fiverr",
+    "icon_color": "#ffffff"
+  },
+  "twitch": {
+    "label": "Twitch",
+    "color": "#9146ff",
+    "icon": "twitch",
+    "icon_color": "#ffffff"
+  },
+  "youtube": {
+    "label": "YouTube",
+    "color": "#ff0000",
+    "icon": "youtube",
+    "icon_color": "#ffffff"
+  },
+  "discord": {
+    "label": "Discord",
+    "color": "#5865f2",
+    "icon": "discord",
+    "icon_color": "#ffffff"
+  },
+  "linkedin": {
+    "label": "LinkedIn",
+    "color": "#0077b5",
+    "icon": "linkedin",
+    "icon_color": "#ffffff"
+  },
+  "twitter": {
+    "label": "Twitter",
+    "color": "#1da1f2",
+    "icon": "twitter",
+    "icon_color": "#ffffff"
+  },
+  "instagram": {
+    "label": "Instagram",
+    "color": "#e4405f",
+    "icon": "instagram",
+    "icon_color": "#ffffff"
+  },
+  "stack-overflow": {
+    "label": "Stack Overflow",
+    "color": "#fe7a16",
+    "icon": "stackoverflow",
+    "icon_color": "#ffffff"
+  },
+  "personal-website": {
+    "label": "Personal Website",
+    "color": "#d52027",
+    "icon": "globe",
+    "icon_color": "#ffffff"
+  },
+  "adb-web-designs": {
+    "label": "ADB Web Designs",
+    "color": "#009fe3",
+    "icon": "globe",
+    "icon_color": "#ffffff"
+  },
+  "whatsapp": {
+    "label": "WhatsApp",
+    "color": "#25d366",
+    "icon": "whatsapp",
+    "icon_color": "#ffffff"
+  },
+  "messenger": {
+    "label": "Messenger",
+    "color": "#00b2ff",
+    "icon": "messenger",
+    "icon_color": "#ffffff"
+  },
+  "email": {
+    "label": "Email",
+    "color": "#000000",
+    "icon": "gmail",
+    "icon_color": "#ffffff"
+  },
+  "swift": {
+    "label": "Swift",
+    "color": "#f05138",
+    "icon": "swift",
+    "icon_color": "#ffffff"
+  },
+  "go": {
+    "label": "Go",
+    "color": "#00728f",
+    "icon": "go",
+    "icon_color": "#ffffff"
+  },
+  "terraform": {
+    "label": "Terraform",
+    "color": "#7b42bc",
+    "icon": "terraform",
+    "icon_color": "#ffffff"
+  },
+  "ansible": {
+    "label": "Ansible",
+    "color": "#c80000",
+    "icon": "ansible",
+    "icon_color": "#ffffff"
+  },
+  "home-assistant": {
+    "label": "Home Assistant",
+    "color": "#0b7fab",
+    "icon": "homeassistant",
+    "icon_color": "#ffffff"
+  },
+  "cloudflare": {
+    "label": "Cloudflare",
+    "color": "#c9510c",
+    "icon": "cloudflare",
+    "icon_color": "#ffffff"
+  },
+  "grafana": {
+    "label": "Grafana",
+    "color": "#d9480f",
+    "icon": "grafana",
+    "icon_color": "#ffffff"
+  },
+  "kubernetes": {
+    "label": "Kubernetes",
+    "color": "#326ce5",
+    "icon": "kubernetes",
+    "icon_color": "#ffffff"
+  },
+  "adb-software-solutions": {
+    "label": "ADB Software Solutions",
+    "color": "#0e7490",
+    "icon": "globe",
+    "icon_color": "#ffffff"
+  }
+}

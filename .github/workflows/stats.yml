@@ -1,0 +1,71 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ["scripts/**", ".github/workflows/stats.yml"]
+  pull_request:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats-${{ github.ref }}
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover tests
+      - run: python3 scripts/badges.py
+      - run: python3 scripts/stats.py activity
+        id: activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # If the app tokens fail, the run goes red but the activity card is still
+      # committed and the other two cards keep their last good version.
+      - uses: actions/create-github-app-token@v3
+        id: personal
+        with:
+          client-id: ${{ vars.STATS_APP_CLIENT_ID }}
+          private-key: ${{ secrets.STATS_APP_PRIVATE_KEY }}
+          owner: adambirds
+          permission-metadata: read
+          permission-pull-requests: read
+      - uses: actions/create-github-app-token@v3
+        id: adb
+        with:
+          client-id: ${{ vars.STATS_APP_CLIENT_ID }}
+          private-key: ${{ secrets.STATS_APP_PRIVATE_KEY }}
+          owner: adb-software-solutions
+          permission-metadata: read
+          permission-pull-requests: read
+      - uses: actions/create-github-app-token@v3
+        id: switch
+        with:
+          client-id: ${{ vars.STATS_APP_CLIENT_ID }}
+          private-key: ${{ secrets.STATS_APP_PRIVATE_KEY }}
+          owner: switchonyourcode
+          permission-metadata: read
+          permission-pull-requests: read
+      - run: python3 scripts/stats.py totals
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TOKEN_ADAMBIRDS: ${{ steps.personal.outputs.token }}
+          TOKEN_ADB_SOFTWARE_SOLUTIONS: ${{ steps.adb.outputs.token }}
+          TOKEN_SWITCHONYOURCODE: ${{ steps.switch.outputs.token }}
+      - name: Commit the new graphics
+        if: ${{ !cancelled() && steps.activity.outcome == 'success' && github.ref == 'refs/heads/master' }}
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: Update profile graphics."
+          git pull --rebase
+          git push
