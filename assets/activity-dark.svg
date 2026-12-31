@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="830" height="342" viewBox="0 0 830 342" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
 <title>Contribution activity</title>
-<desc>Last 52 weeks: 7,296 (contributions); Current streak: 5 days (26 Dec 2026 – 30 Dec 2026); Longest streak: 529 days (11 Jan 2024 – 22 Jun 2025)</desc>
+<desc>Last 52 weeks: 7,502 (contributions); Current streak: 6 days (26 Dec 2026 – 31 Dec 2026); Longest streak: 529 days (11 Jan 2024 – 22 Jun 2025)</desc>
 <rect x=".5" y=".5" width="829" height="341" rx="8" fill="#0d1117" stroke="#3d444d"/>
 <text x="24" y="36" fill="#f0f6fc" font-size="16" font-weight="600" text-anchor="start">Contribution activity</text>
 <text x="24" y="70" fill="#9198a1" font-size="14" font-weight="400" text-anchor="start">Last 52 weeks</text>
-<text x="24" y="104" fill="#f0f6fc" font-size="30" font-weight="600" text-anchor="start">7,296</text>
+<text x="24" y="104" fill="#f0f6fc" font-size="30" font-weight="600" text-anchor="start">7,502</text>
 <text x="24" y="126" fill="#9198a1" font-size="13" font-weight="400" text-anchor="start">contributions</text>
 <text x="294" y="70" fill="#9198a1" font-size="14" font-weight="400" text-anchor="start">Current streak</text>
-<text x="294" y="104" fill="#f0f6fc" font-size="30" font-weight="600" text-anchor="start">5 days</text>
-<text x="294" y="126" fill="#9198a1" font-size="13" font-weight="400" text-anchor="start">26 Dec 2026 – 30 Dec 2026</text>
+<text x="294" y="104" fill="#f0f6fc" font-size="30" font-weight="600" text-anchor="start">6 days</text>
+<text x="294" y="126" fill="#9198a1" font-size="13" font-weight="400" text-anchor="start">26 Dec 2026 – 31 Dec 2026</text>
 <text x="564" y="70" fill="#9198a1" font-size="14" font-weight="400" text-anchor="start">Longest streak</text>
 <text x="564" y="104" fill="#f0f6fc" font-size="30" font-weight="600" text-anchor="start">529 days</text>
 <text x="564" y="126" fill="#9198a1" font-size="13" font-weight="400" text-anchor="start">11 Jan 2024 – 22 Jun 2025</text>
@@ -22,14 +22,13 @@
 <path d="M64 182H806" stroke="#262c36"/>
 <text x="54" y="186" fill="#9198a1" font-size="12" font-weight="400" text-anchor="end">1,500</text>
 <path fill="#0ea5c6" d="M66.0 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
-<path fill="#0ea5c6" d="M80.3 302v-1.9q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v1.9z"/>
-<path fill="#0ea5c6" d="M94.5 302v-1.5q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v1.5z"/>
-<path fill="#0ea5c6" d="M108.8 302v-0.0q0-3.2 3.2-3.2h3.9q3.2 0 3.2 3.2v0.0z"/>
+<path fill="#0ea5c6" d="M80.3 302v-2.2q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v2.2z"/>
+<path fill="#0ea5c6" d="M94.5 302v-2.0q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v2.0z"/>
+<path fill="#0ea5c6" d="M108.8 302v-0.0q0-2.5 2.5-2.5h5.3q2.5 0 2.5 2.5v0.0z"/>
 <path fill="#0ea5c6" d="M123.1 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
 <text x="137.346" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Feb</text>
 <path fill="#0ea5c6" d="M137.3 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
 <path fill="#0ea5c6" d="M151.6 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
-<path fill="#0ea5c6" d="M165.9 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
 <text x="194.423" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Mar</text>
 <path fill="#0ea5c6" d="M194.4 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
 <path fill="#0ea5c6" d="M223.0 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
@@ -37,7 +36,7 @@
 <text x="251.5" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Apr</text>
 <path fill="#0ea5c6" d="M251.5 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
 <path fill="#0ea5c6" d="M294.3 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
-<text x="322.846" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">May</text>
+<text x="308.577" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">May</text>
 <path fill="#0ea5c6" d="M337.1 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
 <path fill="#0ea5c6" d="M365.7 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
 <text x="379.923" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Jun</text>
@@ -49,28 +48,28 @@
 <path fill="#0ea5c6" d="M494.1 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
 <text x="508.346" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Aug</text>
 <path fill="#0ea5c6" d="M508.3 302v-0.0q0-3.0 3.0-3.0h4.3q3.0 0 3.0 3.0v0.0z"/>
-<path fill="#0ea5c6" d="M522.6 302v-94.3q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v94.3z"/>
-<path fill="#0ea5c6" d="M536.9 302v-29.9q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v29.9z"/>
-<path fill="#0ea5c6" d="M551.2 302v-19.3q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v19.3z"/>
+<path fill="#0ea5c6" d="M522.6 302v-107.4q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v107.4z"/>
+<path fill="#0ea5c6" d="M536.9 302v-24.2q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v24.2z"/>
+<path fill="#0ea5c6" d="M551.2 302v-12.1q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v12.1z"/>
 <text x="565.423" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Sep</text>
-<path fill="#0ea5c6" d="M565.4 302v-20.0q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v20.0z"/>
-<path fill="#0ea5c6" d="M579.7 302v-11.0q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v11.0z"/>
-<path fill="#0ea5c6" d="M594.0 302v-17.0q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v17.0z"/>
+<path fill="#0ea5c6" d="M565.4 302v-20.9q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v20.9z"/>
+<path fill="#0ea5c6" d="M579.7 302v-17.1q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v17.1z"/>
+<path fill="#0ea5c6" d="M594.0 302v-9.8q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v9.8z"/>
 <path fill="#0ea5c6" d="M608.2 302v-0.0q0-2.0 2.0-2.0h6.3q2.0 0 2.0 2.0v0.0z"/>
 <text x="622.5" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Oct</text>
 <path fill="#0ea5c6" d="M622.5 302v-0.6q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v0.6z"/>
-<path fill="#0ea5c6" d="M636.8 302v-17.8q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v17.8z"/>
-<path fill="#0ea5c6" d="M651.0 302v-16.8q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v16.8z"/>
-<path fill="#0ea5c6" d="M665.3 302v-36.3q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v36.3z"/>
-<path fill="#0ea5c6" d="M679.6 302v-44.1q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v44.1z"/>
+<path fill="#0ea5c6" d="M636.8 302v-18.6q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v18.6z"/>
+<path fill="#0ea5c6" d="M651.0 302v-17.7q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v17.7z"/>
+<path fill="#0ea5c6" d="M665.3 302v-38.0q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v38.0z"/>
+<path fill="#0ea5c6" d="M679.6 302v-41.3q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v41.3z"/>
 <text x="693.846" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Nov</text>
-<path fill="#0ea5c6" d="M693.8 302v-55.6q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v55.6z"/>
-<path fill="#0ea5c6" d="M708.1 302v-24.0q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v24.0z"/>
-<path fill="#0ea5c6" d="M722.4 302v-7.4q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v7.4z"/>
-<path fill="#0ea5c6" d="M736.7 302v-3.2q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v3.2z"/>
+<path fill="#0ea5c6" d="M693.8 302v-63.0q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v63.0z"/>
+<path fill="#0ea5c6" d="M708.1 302v-16.6q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v16.6z"/>
+<path fill="#0ea5c6" d="M722.4 302v-7.0q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v7.0z"/>
+<path fill="#0ea5c6" d="M736.7 302v-6.6q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v6.6z"/>
 <text x="750.923" y="322" fill="#9198a1" font-size="12" font-weight="400" text-anchor="start">Dec</text>
-<path fill="#0ea5c6" d="M750.9 302v-27.9q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v27.9z"/>
-<path fill="#0ea5c6" d="M765.2 302v-11.5q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v11.5z"/>
+<path fill="#0ea5c6" d="M750.9 302v-24.7q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v24.7z"/>
+<path fill="#0ea5c6" d="M765.2 302v-11.4q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v11.4z"/>
 <path fill="#0ea5c6" d="M779.5 302v-5.4q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v5.4z"/>
-<path fill="#0ea5c6" d="M793.7 302v-36.6q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v36.6z"/>
+<path fill="#0ea5c6" d="M793.7 302v-53.0q0-4.0 4.0-4.0h2.3q4.0 0 4.0 4.0v53.0z"/>
 </svg>
